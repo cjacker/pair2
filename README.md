@@ -56,7 +56,7 @@ go build
 - 访问URL或扫描二维码打开下载列表，点击下载按钮即可下载
 
 ## 界面预览
-<center><img src="images/upload.png" alt="Screenshot" width="30%"><img src="images/download.png" alt="Screenshot" width="30%"></center>
+<img src="images/upload.png" alt="Screenshot" width="30%"><img src="images/download.png" alt="Screenshot" width="30%">
 
 ## 退出程序
 按下 `Ctrl + C` 即可退出程序。
